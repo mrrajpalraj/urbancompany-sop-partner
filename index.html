@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Company — Bathroom Cleaning SOP Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar / Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo-area">
+                <div class="uc-badge">UC</div>
+                <div class="logo-text">
+                    <h1>Urban Company</h1>
+                    <span>Bathroom Cleaning Standard Operating Procedure (SOP)</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-outline" id="printBtn"><i class="fa-solid fa-print"></i> Print SOP</button>
+                <button class="btn btn-primary" id="toggleChecklistBtn"><i class="fa-solid fa-clipboard-check"></i> Interactive Audit Checklist</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-tag"><i class="fa-solid fa-shield-halved"></i> Official Training & Execution Portal</div>
+            <h2>Professional Bathroom Cleaning SOP</h2>
+            <p>Comprehensive step-by-step guidelines, chemical dilution standards, pre-cleaning inspection rules, and mandatory proof-of-work photo protocols for Urban Company service partners.</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <strong>Step 1–5 Workflow</strong>
+                        <span>Structured Timeframes</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-flask"></i>
+                    <div>
+                        <strong>Precise Dilution</strong>
+                        <span>APC & Gotile Plus Standards</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-camera"></i>
+                    <div>
+                        <strong>6-Angle Photos</strong>
+                        <span>Mandatory Proof of Work</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Sidebar Navigation / Quick Jump -->
+        <aside class="sidebar">
+            <h3><i class="fa-solid fa-list-check"></i> SOP Navigation</h3>
+            <ul class="sop-nav-list">
+                <li><a href="#step1" class="active"><i class="fa-solid fa-1"></i> Step 1: Inspection & Set-up</a></li>
+                <li><a href="#step2"><i class="fa-solid fa-2"></i> Step 2: Pre-Cleaning Action</a></li>
+                <li><a href="#step3"><i class="fa-solid fa-3"></i> Step 3: Dry Dusting & Walls</a></li>
+                <li><a href="#step4"><i class="fa-solid fa-4"></i> Step 4: Wet Wiping & Fixtures</a></li>
+                <li><a href="#step5"><i class="fa-solid fa-5"></i> Step 5: WC & Proof of Photos</a></li>
+                <li><a href="#chemicals"><i class="fa-solid fa-flask-vial"></i> Chemical Guide & PPE</a></li>
+            </ul>
+
+            <div class="quick-calculator">
+                <h4><i class="fa-solid fa-calculator"></i> Dilution Reference</h4>
+                <p>Standard Bottle: <strong>500 ml</strong></p>
+                <p>Required Chemical: <strong>75 ml (15%)</strong></p>
+                <span class="badge-pill">APC / Gotile Plus</span>
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <div class="content-area">
+
+            <!-- STEP 1 -->
+            <section id="step1" class="sop-card">
+                <div class="card-header">
+                    <div class="step-number">01</div>
+                    <div>
+                        <h2>Inspection and Set-up (निरीक्षण और सामान जमाना)</h2>
+                        <span class="time-badge"><i class="fa-regular fa-clock"></i> 6–7 Minutes</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <div class="highlight-box">
+                        <h4><i class="fa-solid fa-hands-clapping"></i> Greeting Script (ग्रेंडिंग स्क्रिप्ट)</h4>
+                        <p><strong>हिंदी:</strong> "गुड मॉर्निंग/आफ्टरनून सर/मैम, मैं अर्बन कंपनी से अनिल, आपकी बाथरूम क्लीनिंग की बुकिंग के लिए आया हूँ। क्या आप बता सकते हैं कि बाथरूम कहाँ है?"</p>
+                        <p><strong>English:</strong> "Good morning/afternoon sir/ma'am, I am Anil from Urban Company, here for your bathroom cleaning booking. Could you please show me where the bathroom is?"</p>
+                    </div>
+
+                    <h3>Process Flow Overview</h3>
+                    <div class="table-responsive">
+                        <table class="sop-table">
+                            <thead>
+                                <tr>
+                                    <th>Step #</th>
+                                    <th>Task (कार्य विवरण)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1</td><td>गीट करें + परिचय दें <em>(Greet + Introduce yourself)</em></td></tr>
+                                <tr><td>2</td><td>जॉब शुरू करने का OTP <em>(Job Start OTP Verification)</em></td></tr>
+                                <tr><td>3</td><td>बाथरूम की दिशा <em>(Confirm Bathroom Location)</em></td></tr>
+                                <tr><td>4</td><td>ग्लव्स और मास्क पहनें + निरीक्षण/जांच <em>(Wear PPE + Initial Inspection)</em></td></tr>
+                                <tr><td>5</td><td>ग्राहक का सामान प्लास्टिक शीट पर रखें <em>(Place belongings on PVC sheet outside)</em></td></tr>
+                                <tr><td>6</td><td>कैडी सेट-अप और केमिकल डाइल्यूशन <em>(Caddy Set-up & Chemical Preparation)</em></td></tr>
+                                <tr><td>7</td><td>बाथरूम की तस्वीरें लें <em>(Capture Pre-Cleaning Photos)</em></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3 class="mt-4">4 Key Points for Customer Consultation</h3>
+                    <div class="grid-2">
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-triangle-exclamation text-warning"></i> 1. Damage / टूट-फूट / ढीलापन</h5>
+                            <p>Check tiles, basin, fixtures, WC. Note scale and damaged chrome plating on taps and mirrors before starting.</p>
+                        </div>
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-ban text-danger"></i> 2. Out of Scope (दायरे से बाहर)</h5>
+                            <p>"सर/मैम, माफ़ी चाहूंगा – खिड़की के बाहर, कैबिनेट के अंदर और आपका निजी सामान हम साफ नहीं करते।"</p>
+                        </div>
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-circle-info text-info"></i> 3. Expected Results (परिणाम सीमा)</h5>
+                            <p>Inform customer beforehand if hard water stains (खारे पानी के दाग) are too thick to be fully removed.</p>
+                        </div>
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-bullseye text-success"></i> 4. Job Focus (विशेष ध्यान)</h5>
+                            <p>"क्या कोई ऐसा विशेष एरिया है जिस पर आप चाहते हैं कि मैं विशेष ध्यान दूँ?"</p>
+                        </div>
+                    </div>
+
+                    <h3 class="mt-4">Mandatory Pre-Cleaning Photo Guidelines (6 Angles)</h3>
+                    <div class="photo-grid">
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>1. Front Corners</h4>
+                            <p>Lower corners of front wall must be clearly visible.</p>
+                            <span class="badge-success">Both lower corners visible</span>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>2. Back Corners</h4>
+                            <p>Lower corners of door wall must be clearly visible.</p>
+                            <span class="badge-success">No hidden spots</span>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>3. Showerhead</h4>
+                            <p>Take photo from side view for full showerhead clarity.</p>
+                            <span class="badge-success">Full side view</span>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>4. Bathing Fixture</h4>
+                            <p>Ensure space behind fixtures is clearly visible.</p>
+                            <span class="badge-success">Behind-fixture view</span>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>5. Basin Fixture</h4>
+                            <p>Fixtures or cabinet covers must be clearly captured.</p>
+                            <span class="badge-success">Clear fixture view</span>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4>6. WC Side View</h4>
+                            <p>Flap closed, clear view of WC and water tank.</p>
+                            <span class="badge-success">Clear side profile</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 2 -->
+            <section id="step2" class="sop-card">
+                <div class="card-header">
+                    <div class="step-number">02</div>
+                    <div>
+                        <h2>Pre-Cleaning Action & Dry Abrasion (प्री-क्लीनिंग एक्शन और ड्राई एब्रेशन)</h2>
+                        <span class="time-badge"><i class="fa-regular fa-clock"></i> 5–10 Minutes</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Hard Water Stain & Scale Removal</h3>
+                    <p>Apply acid/descaling solution carefully on heavy water scale areas using appropriate pads. Scrub gently to avoid scratching chrome or ceramic surfaces.</p>
+
+                    <div class="grid-2 mt-3">
+                        <div class="step-detail-card">
+                            <h4><i class="fa-solid fa-brush"></i> Dry Abrasion (ड्राई एब्रेशन)</h4>
+                            <p>Use specialized scrubbing pads on dry tiled surfaces with heavy scaling before applying water or general detergent.</p>
+                        </div>
+                        <div class="step-detail-card">
+                            <h4><i class="fa-solid fa-triangle-exclamation"></i> Safety Precaution</h4>
+                            <p>Never mix chemical products. Always ensure adequate ventilation and wear rubber gloves and eye protection.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 3 -->
+            <section id="step3" class="sop-card">
+                <div class="card-header">
+                    <div class="step-number">03</div>
+                    <div>
+                        <h2>Dry Dusting & Ceiling/Walls (ड्राई डस्टिंग और छत/दीवारें)</h2>
+                        <span class="time-gap"><i class="fa-regular fa-clock"></i> Standard Protocol</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Ceiling, Exhaust Fans & Walls Cleaning</h3>
+                    <ul class="sop-list">
+                        <li><strong>Cobweb Removal (मकड़ी के जाले हटाना):</strong> Use extension duster to thoroughly clean ceiling corners and light fixtures.</li>
+                        <li><strong>Exhaust Fan Cleaning (एग्जॉस्ट फैन की सफाई):</strong> Dust and wipe exhaust fan blades and outer grill.</li>
+                        <li><strong>Wall Tile Dusting:</strong> Wipe down upper wall tiles using dry microfiber cloth before wet washing.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- STEP 4 -->
+            <section id="step4" class="sop-card">
+                <div class="card-header">
+                    <div class="step-number">04</div>
+                    <div>
+                        <h2>Wet Wiping, Glass & Fixtures (वेट वाइपिंग, कांच और फिक्सचर्स)</h2>
+                        <span class="time-gap"><i class="fa-regular fa-clock"></i> Detailed Polish</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Detailed Fixture Polishing & Glass Care</h3>
+                    <div class="grid-2">
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-sparkles text-primary"></i> CP & Stainless Steel Fixtures</h5>
+                            <p>Clean taps, showers, and spouts using APC or specialized chrome-safe cleaner. Buff dry with a microfiber cloth for mirror shine.</p>
+                        </div>
+                        <div class="info-box">
+                            <h5><i class="fa-solid fa-window-maximize text-info"></i> Mirrors & Glass Partitions</h5>
+                            <p>Use glass cleaner to remove water marks and fingerprints without leaving streaks.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 5 -->
+            <section id="step5" class="sop-card">
+                <div class="card-header">
+                    <div class="step-number">05</div>
+                    <div>
+                        <h2>WC / Toilet Bowl & Proof of Work (डब्ल्यूसी और काम का प्रमाण)</h2>
+                        <span class="time-gap"><i class="fa-regular fa-clock"></i> Final Inspection</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Toilet Sanitization & Final Floor Mopping</h3>
+                    <p>Apply toilet bowl cleaner inside and under the rim. Scrub thoroughly with toilet brush, flush, and wipe outer ceramic surface. Clean and mop the floor from inside out towards the exit.</p>
+
+                    <div class="highlight-box mt-3">
+                        <h4><i class="fa-solid fa-camera-rotate"></i> Post-Cleaning Completion Photos</h4>
+                        <p>Take final completion photos matching the exact 6 angles captured during Step 1 inspection to prove quality standards.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CHEMICALS & PPE -->
+            <section id="chemicals" class="sop-card">
+                <div class="card-header bg-gradient">
+                    <div class="step-number"><i class="fa-solid fa-flask-vial"></i></div>
+                    <div>
+                        <h2>Chemical Dilution & Safety Standards (केमिकल और सुरक्षा मानक)</h2>
+                        <span class="time-badge">Essential PPE & Ratios</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Chemical Mixing Guide</h3>
+                    <div class="table-responsive">
+                        <table class="sop-table">
+                            <thead>
+                                <tr>
+                                    <th>Chemical Name</th>
+                                    <th>Dilution Ratio</th>
+                                    <th>Usage Area / Application</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>APC (All Purpose Cleaner)</strong></td>
+                                    <td>75 ml in 500 ml bottle (15%)</td>
+                                    <td>Cleaning above 4 feet height, walls, and general surfaces.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Gotile Plus (गोटाइल प्लस)</strong></td>
+                                    <td>75 ml in 500 ml bottle (15%)</td>
+                                    <td>Walls and floor tiles (Strictly on tiles, avoid marble).</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3 class="mt-4">Mandatory PPE (Personal Protective Equipment)</h3>
+                    <div class="grid-3">
+                        <div class="ppe-card">
+                            <i class="fa-solid fa-mitten"></i>
+                            <h4>Rubber Gloves</h4>
+                            <p>Protect hands from harsh chemicals and descaling acids.</p>
+                        </div>
+                        <div class="ppe-card">
+                            <i class="fa-solid fa-head-side-mask"></i>
+                            <h4>Protective Mask</h4>
+                            <p>Prevent inhalation of chemical fumes and dust particles.</p>
+                        </div>
+                        <div class="ppe-card">
+                            <i class="fa-solid fa-glasses"></i>
+                            <h4>Eye Glasses</h4>
+                            <p>Shield eyes from accidental chemical splashes during scrubbing.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Interactive Audit Checklist Modal / Panel -->
+    <div id="checklistModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-clipboard-check"></i> Interactive SOP Compliance Checklist</h3>
+                <span class="close-btn" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Check off each task as you complete the bathroom cleaning job to ensure 100% compliance with Urban Company quality standards.</p>
+
+                <div class="checklist-group">
+                    <h4>Step 1: Inspection & Set-up</h4>
+                    <label><input type="checkbox"> Greet customer & introduce yourself</label>
+                    <label><input type="checkbox"> Verify Job Start OTP</label>
+                    <label><input type="checkbox"> Put on PPE (Gloves, Mask, Glasses)</label>
+                    <label><input type="checkbox"> Lay PVC sheet & place customer belongings outside</label>
+                    <label><input type="checkbox"> Set up caddy & prepare 15% chemical dilution</label>
+                    <label><input type="checkbox"> Capture 6 mandatory pre-cleaning photos</label>
+                </div>
+
+                <div class="checklist-group">
+                    <h4>Step 2 & 3: Pre-Cleaning & Dry Dusting</h4>
+                    <label><input type="checkbox"> Treat heavy hard water stains & dry abrasion</label>
+                    <label><input type="checkbox"> Remove cobwebs from ceiling and corners</label>
+                    <label><input type="checkbox"> Dust and wipe exhaust fan</label>
+                </div>
+
+                <div class="checklist-group">
+                    <h4>Step 4 & 5: Wet Wiping, WC & Completion</h4>
+                    <label><input type="checkbox"> Clean CP fittings, taps, and showerhead</label>
+                    <label><input type="checkbox"> Wash tiles and glass partitions</label>
+                    <label><input type="checkbox"> Sanitize and scrub WC bowl & tank</label>
+                    <label><input type="checkbox"> Final floor mopping from inside out</label>
+                    <label><input type="checkbox"> Capture 6 mandatory post-cleaning proof photos</label>
+                </div>
+
+                <div class="checklist-footer">
+                    <button class="btn btn-primary" id="resetChecklist">Reset Checklist</button>
+                    <span id="progressText">Completed: 0 / 14</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Urban Company Service Partner Training Portal. All rights reserved.</p>
+        <p>Standard Operating Procedure — Bathroom Cleaning Version 2.5</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
